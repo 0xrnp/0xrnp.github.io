@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://0xrnp.github.io/</loc></url>
-  <url><loc>https://0xrnp.github.io/writing/</loc></url>
-  <url><loc>https://0xrnp.github.io/writing/building-lazymobile/</loc></url>
-  <url><loc>https://0xrnp.github.io/writing/go-async-without-await/</loc></url>
-  <url><loc>https://0xrnp.github.io/writing/go-context-explained/</loc></url>
-  <url><loc>https://0xrnp.github.io/writing/goroutines-explained/</loc></url>
-  <url><loc>https://0xrnp.github.io/writing/kubernetes-architecture/</loc></url>
-  <url><loc>https://0xrnp.github.io/writing/kubernetes-networking/</loc></url>
-  <url><loc>https://0xrnp.github.io/writing/reading-mongodb-explain/</loc></url>
+  <url><loc>https://0xrnp.in/</loc></url>
+  <url><loc>https://0xrnp.in/writing/</loc></url>
+  <url><loc>https://0xrnp.in/writing/building-lazymobile/</loc></url>
+  <url><loc>https://0xrnp.in/writing/go-async-without-await/</loc></url>
+  <url><loc>https://0xrnp.in/writing/go-context-explained/</loc></url>
+  <url><loc>https://0xrnp.in/writing/goroutines-explained/</loc></url>
+  <url><loc>https://0xrnp.in/writing/kubernetes-architecture/</loc></url>
+  <url><loc>https://0xrnp.in/writing/kubernetes-networking/</loc></url>
+  <url><loc>https://0xrnp.in/writing/reading-mongodb-explain/</loc></url>
 </urlset>
